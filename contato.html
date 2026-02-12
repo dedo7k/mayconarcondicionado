@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Maycon Ar-Condicionado</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        header { background-color: #007bff; color: white; text-align: center; padding: 20px; }
+        nav { text-align: center; margin: 20px 0; }
+        nav a { margin: 0 15px; text-decoration: none; color: #007bff; font-weight: bold; }
+        section { max-width: 800px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        form { display: flex; flex-direction: column; }
+        input, textarea { margin: 10px 0; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+        button { padding: 10px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        footer { text-align: center; padding: 10px; background: #007bff; color: white; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Entre em Contato</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+    
+    <section>
+        <h2>Fale Conosco</h2>
+        <p>Agende seu serviço ou tire dúvidas. Respondemos rapidamente!</p>
+        <p><strong>Telefone/WhatsApp:</strong> [SEU TELEFONE, ex.: (11) 99999-9999]</p>
+        <p><strong>E-mail:</strong> [SEU EMAIL, ex.: contato@mayconar.com]</p>
+        <p><strong>Endereço/Localização:</strong> [SEU ENDEREÇO, ex.: Rua Exemplo, 123 - São Paulo/SP]</p>
+        
+        <h3>Envie uma Mensagem</h3>
+        <form action="https://formspree.io/f/[SEU ID DO FORMSPREE]" method="POST">  <!-- Substitua [SEU ID DO FORMSPREE] pelo ID gratuito do Formspree (veja instruções abaixo) -->
+            <input type="text" name="nome" placeholder="Seu Nome" required>
+            <input type="email" name="email" placeholder="Seu E-mail" required>
+            <textarea name="mensagem" placeholder="Sua Mensagem" rows="5" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Maycon Ar-Condicionado. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
